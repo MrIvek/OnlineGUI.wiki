@@ -1,0 +1,5 @@
+- [x] **Add unlimited gui pages**
+- [x] **Essentials Support**
+- [x] **GroupManager Support**
+- [ ] **Add config.yml file**
+- [ ] **Bungeecord Support**
