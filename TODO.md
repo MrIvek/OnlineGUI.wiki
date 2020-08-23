@@ -1,4 +1,5 @@
-- [x] **Add unlimited gui pages**
+- [x] **Unlimited gui pages**
+- [x] **Automatic GUI update when players join and quit**
 - [x] **Essentials Support**
 - [x] **GroupManager Support**
 - [ ] **Add config.yml file**
